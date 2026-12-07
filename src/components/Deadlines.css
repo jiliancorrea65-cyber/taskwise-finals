@@ -1,0 +1,158 @@
+
+/* Deadlines Layout */
+
+.deadlines-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Summary Cards */
+
+.deadline-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.deadline-stat {
+  background: #ffffff;
+  border: 1px solid #e9e7ef;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.deadline-stat p {
+  color: #898997;
+  font-size: 14px;
+  margin: 0 0 15px;
+}
+
+.deadline-stat h2 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.overdue-count {
+  color: #d64545;
+}
+
+.today-count {
+  color: #e9a044;
+}
+
+.upcoming-count {
+  color: #7955df;
+}
+
+/* Deadline Sections */
+
+.deadline-section {
+  background: #ffffff;
+  border: 1px solid #e9e7ef;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.deadline-section h3 {
+  color: #202338;
+  font-size: 22px;
+  margin: 0 0 20px;
+}
+
+.deadline-empty {
+  background: #faf9fd;
+  border: 1px dashed #dedbe8;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  color: #898997;
+  margin: 0;
+}
+
+/* Task Cards */
+
+.deadline-card {
+  background: #faf9fd;
+  border: 1px solid #e9e7ef;
+  border-left: 4px solid #7955df;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.deadline-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.deadline-card h4 {
+  color: #202338;
+  font-size: 18px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.deadline-card p {
+  color: #898997;
+  font-size: 14px;
+  margin: 12px 0;
+}
+
+/* Priority Badges */
+
+.deadline-priority {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.deadline-priority.high {
+  background: #ffe8e8;
+  color: #d64545;
+}
+
+.deadline-priority.medium {
+  background: #fff2dc;
+  color: #a66a16;
+}
+
+.deadline-priority.low {
+  background: #e4f7ee;
+  color: #25865e;
+}
+
+/* Deadline Information */
+
+.deadline-card .deadline-date {
+  color: #7955df;
+  font-weight: 600;
+}
+
+.deadline-card .deadline-remaining {
+  color: #7955df;
+  font-weight: 600;
+}
+
+.deadline-card .deadline-remaining.overdue {
+  color: #d64545;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .deadline-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .deadline-section {
+    padding: 18px;
+  }
+
+  .deadline-card {
+    padding: 15px;
+  }
+}

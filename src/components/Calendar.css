@@ -1,0 +1,190 @@
+
+/* Calendar Container */
+
+.calendar-container {
+  background: #ffffff;
+  border: 1px solid #e9e7ef;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+/* Calendar Header */
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.calendar-header h3 {
+  font-size: 22px;
+  color: #202338;
+  margin: 0;
+  text-align: center;
+}
+
+.calendar-header button {
+  background: #eee9fc;
+  color: #7955df;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calendar-header button:hover {
+  background: #7955df;
+  color: white;
+}
+
+/* Calendar Grid */
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.calendar-weekday {
+  text-align: center;
+  color: #898997;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 12px 0;
+}
+
+.calendar-day,
+.calendar-empty {
+  min-height: 90px;
+  min-width: 0;
+  border-radius: 10px;
+}
+
+.calendar-day {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 10px;
+  background: #faf9fd;
+  border: 1px solid #e9e7ef;
+  color: #202338;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition: 0.2s;
+}
+
+.calendar-day:hover {
+  background: #eee9fc;
+  border-color: #7955df;
+}
+
+.calendar-day.selected {
+  background: #eee9fc;
+  border: 2px solid #7955df;
+}
+
+.calendar-day > span:first-child {
+  font-weight: 600;
+}
+
+/* Calendar Task Labels */
+
+.calendar-task {
+  display: block;
+  width: 100%;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calendar-task.high {
+  background: #ffe8e8;
+  color: #d64545;
+}
+
+.calendar-task.medium {
+  background: #fff2dc;
+  color: #a66a16;
+}
+
+.calendar-task.low {
+  background: #e4f7ee;
+  color: #25865e;
+}
+
+/* Selected Date Details */
+
+.calendar-details {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #e9e7ef;
+}
+
+.calendar-details h3 {
+  color: #202338;
+  font-size: 18px;
+}
+
+.calendar-details p {
+  color: #898997;
+  font-size: 14px;
+}
+
+.calendar-detail-card {
+  background: #faf9fd;
+  border-left: 4px solid #7955df;
+  border-radius: 10px;
+  padding: 18px;
+  margin-top: 12px;
+}
+
+.calendar-detail-card h4 {
+  color: #7955df;
+  margin: 0 0 12px;
+}
+
+.calendar-detail-card p {
+  margin: 6px 0;
+}
+
+/* Responsive Calendar */
+
+@media (max-width: 768px) {
+  .calendar-container {
+    padding: 15px;
+  }
+
+  .calendar-grid {
+    gap: 4px;
+  }
+
+  .calendar-day,
+  .calendar-empty {
+    min-height: 65px;
+  }
+
+  .calendar-day {
+    padding: 5px;
+  }
+
+  .calendar-header h3 {
+    font-size: 16px;
+  }
+
+  .calendar-header button {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .calendar-task {
+    font-size: 9px;
+  }
+}

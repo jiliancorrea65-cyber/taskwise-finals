@@ -1,0 +1,178 @@
+
+/* Completed Tasks Page */
+
+.completed-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.completed-eyebrow {
+  color: #7955df;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.completed-header h1 {
+  color: #202338;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.completed-header p {
+  color: #898997;
+  margin: 0;
+}
+
+/* Summary Card */
+
+.completed-summary {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: #ffffff;
+  border: 1px solid #e9e7ef;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.completed-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background: #e4f7ee;
+  color: #259e80;
+  border-radius: 20px;
+  font-size: 40px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.completed-summary p {
+  color: #898997;
+  margin: 0;
+}
+
+.completed-summary h2 {
+  color: #259e80;
+  font-size: 38px;
+  margin: 8px 0;
+}
+
+.completed-summary span {
+  color: #898997;
+  font-size: 14px;
+}
+
+/* Completed Task List */
+
+.completed-list {
+  background: #ffffff;
+  border: 1px solid #e9e7ef;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.completed-list h3 {
+  color: #202338;
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+
+.completed-list > p {
+  color: #898997;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+/* Empty State */
+
+.completed-empty {
+  background: #faf9fd;
+  border: 1px dashed #dedbe8;
+  border-radius: 15px;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.completed-empty h4 {
+  color: #7955df;
+  margin: 0 0 10px;
+}
+
+.completed-empty p {
+  color: #898997;
+  margin: 0;
+}
+
+/* Completed Task Cards */
+
+.completed-card {
+  background: #f8faf9;
+  border: 1px solid #dceee5;
+  border-left: 4px solid #259e80;
+  border-radius: 12px;
+  padding: 22px;
+  margin-top: 16px;
+}
+
+.completed-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.completed-card h4 {
+  color: #202338;
+  font-size: 18px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.completed-card p {
+  color: #898997;
+  font-size: 14px;
+  margin: 12px 0;
+}
+
+.completed-badge {
+  background: #e4f7ee;
+  color: #259e80;
+  border-radius: 20px;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.completed-card .completed-date {
+  color: #7955df;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .completed-summary {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .completed-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+  }
+
+  .completed-header h1 {
+    font-size: 28px;
+  }
+
+  .completed-list {
+    padding: 18px;
+  }
+}
